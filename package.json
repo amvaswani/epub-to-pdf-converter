@@ -1,0 +1,19 @@
+{
+  "name": "epub-to-pdf-converter",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "jszip": "^3.10.1",
+    "multer": "^2.0.2",
+    "puppeteer": "^24.32.0"
+  }
+}
